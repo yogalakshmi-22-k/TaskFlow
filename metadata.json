@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "Full-stack SaaS task management application with authentication, analytics dashboard, and complete task CRUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
